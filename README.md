@@ -3,6 +3,8 @@ A platform for drafting common legal agreements
 
 > **Disclaimer:** Documents drafted with Prelegal are drafts only. It is not legal advice and should be reviewed by a qualified lawyer or attorney.
 
+![Prelegal: the AI assistant asks for each party's details while the Mutual NDA fills in beside the chat](docs/screenshot.png)
+
 ## Repository layout
 
 - `templates/`: Common Paper legal agreement templates (CC BY 4.0), listed in `catalog.json`.
